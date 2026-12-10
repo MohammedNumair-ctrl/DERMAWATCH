@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F6F9FA;
+    color: #1E293B;
+  }
+}
+
+@layer components {
+  .dw-card {
+    @apply bg-white border border-slate-200/80 rounded-xl shadow-card;
+  }
+
+  .dw-input {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#087F8C] focus:outline-none focus:ring-2 focus:ring-[#087F8C]/15 transition;
+  }
+
+  .dw-label {
+    @apply block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5;
+  }
+
+  .dw-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#087F8C] px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#066670] focus:outline-none focus:ring-2 focus:ring-[#087F8C]/40 disabled:opacity-50 disabled:cursor-not-allowed transition;
+  }
+
+  .dw-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-slate-300/60 disabled:opacity-50 disabled:cursor-not-allowed transition;
+  }
+
+  .dw-btn-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#142D42] px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#1E3F5B] focus:outline-none focus:ring-2 focus:ring-[#142D42]/40 disabled:opacity-50 transition;
+  }
+}
